@@ -155,7 +155,8 @@ if st.button("🔍 Scan Market for Tomorrow's Setups"):
             st.dataframe(res_df, use_container_width=True)
         else:
             st.error("ડેટા મેળવવામાં ભૂલ આવી. થોડીવાર પછી પ્રયત્ન કરો.")
-            
+        import requests
+        import streamlit as st
             try:
     ip_info = requests.get("https://api.ipify.org?format=json", timeout=5).json()
     st.caption(f"Current Server Outbound IPv4: {ip_info.get('ip')}")
